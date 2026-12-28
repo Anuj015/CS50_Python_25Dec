@@ -1,0 +1,10 @@
+
+input() : can take an argument itself
+
+Assignment Operator (=) : assingns the value from Right TO Left
+
+> PRINT Arguments :
+    print("Hi " + name) #takes only 1 argument, so we need to concatenate the string with the variable name using the + operator.
+    print("Hi", name) #takes multiple arguments, so we can pass the variable name as a separate argument to the print function.
+    
+    
