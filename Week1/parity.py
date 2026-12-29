@@ -17,10 +17,19 @@ def main():
 
 
 def is_even(n):
-    if n % 2 == 0:
-        return True
-    else:
-        return False
+    
+    # PYTHONIC Approcah
+    # return True if n % 2 == 0  else False
+
+    # even more tighter/succinct Approach
+    return ( n % 2 == 0)
+
+
+# CASUAL Approach
+    # if n % 2 == 0:
+    #     return True
+    # else:
+    #     return False
 
 
 main()
