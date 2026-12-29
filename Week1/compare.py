@@ -3,9 +3,13 @@ y = int(input("What's y:"))
 
 if x < y:
     print("x lesser than y..")
-    
-if x > y:
+
+    # ELIF
+
+elif x > y:
     print("x Greater than y..")
-    
-if x == y:
+
+    # ELSE
+
+else:
     print("x Equals y..")
