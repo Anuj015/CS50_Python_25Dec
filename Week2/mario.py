@@ -14,15 +14,30 @@ def main():
     # Printing a SqUARE
     
 def print_square(size):
-    # i = 0
-    for i in range(size):       #OUTER Loop: for each ROW in square
+    
+    # more explanatory approach
+    
+    for i in range(size):
+        print_row(size)
         
-        for j in range(size):   #INNER Loop: for each brick in row
+def print_row(size):
+    print("#" * size)
+    
+    # more "Pythonic" approach for Pattern printing
+    
+    # for _ in range(size):
+    #     print("#" * size)
+    
+    
+    
+    # for i in range(size):       #OUTER Loop: for each ROW in square
+        
+    #     for j in range(size):   #INNER Loop: for each brick in row
             
-            print("#")          # prints brick
-        # while i < size:
-        #     print("#")
-        #     i += 1
+    #         print("#" , end="")          # prints brick
+            
+    #     print()
+        
     
     
     
