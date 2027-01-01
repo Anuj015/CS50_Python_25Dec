@@ -4,7 +4,7 @@ paid = 0
 
 while paid < 50 :
 
-    print("Amount Due: ", 50 - paid)
+    print("Amount Due:", 50 - paid)
 
     coin = int(input("Insert Coin: "))
 
