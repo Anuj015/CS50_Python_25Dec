@@ -15,7 +15,7 @@ def is_valid(s):
     if not(s[:2].isalpha()):       # 1st 2 letr being aplhaBets
         return False
 
-    if not(s.isalnum()):            # all
+    if not(s.isalnum()):            
         return False
 
     for i, char in enumerate(s):        #Walk through the plate. i is the position, and char is the character there.
